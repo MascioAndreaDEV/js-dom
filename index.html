@@ -27,14 +27,9 @@
                     <form action="" id="biglietteria">
 
                         <div class="mb-3">
-                            <label for="Nome" class="form-label">Inserisci il tuo Nome</label>
+                            <label for="nome-completo" class="form-label">Inserisci il tuo Nome e cognome</label>
 
-                            <input type="text" class="form-control" id="Nome" placeholder="Nome">
-                        </div>
-
-                        <div class="mb-3">
-                            <label for="cognome" class="form-label">il tuo cognome</label>
-                            <input type="text" class="form-control" id="cognome" placeholder="Cognome">
+                            <input type="text" class="form-control" id="nome-completo" placeholder="nome-completo">
                         </div>
 
                         <div class="mb-3">
@@ -68,8 +63,12 @@
 
                 <!--creao strurrura biglietto creato-->
 
-                <div class="businness-card col">
-                    ecco il tuo biglietto!
+                <div class="biglietto-cont col">
+                    <div class="dati-biglietto ">
+                        <h2 id="display-name" class="h5">Full Name</h2>
+                        <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
+                        <h3 id="display-età" class="h4">fascia d'età</h3>
+                    </div>
                 </div>
 
 
