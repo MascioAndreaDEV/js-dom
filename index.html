@@ -19,10 +19,12 @@
 
         <!--contenitore del form -->
         <div class="container my-5">
-            <div class="row row-cols-2">
+            <div class="row row g-4">
 
                 <!-- creo il form -->
-                <div class="col">
+                <div class="col-md-6">
+
+                    <h3 class="h5 mb-4 text-secondary">Inserisci i tuoi Dati</h3>
 
                     <form action="" id="biglietteria">
 
@@ -38,7 +40,7 @@
                             <input type="text" class="form-control" id="chilometri" placeholder="000">
                         </div>
 
-                        <div class="mb-3">
+                        <div class="mb-4">
 
                             <select id="eta" class="form-select" aria-label="Default select example">
 
@@ -53,26 +55,27 @@
                             </select>
 
                         </div>
-
-
-                        <button type="submit" class="btn btn-primary" value="send"> calcola il prezzo del viaggio!
-                        </button>
-
-                    </form>
-                </div>
-
-                <!--creao strurrura biglietto creato-->
-
-                <div class="biglietto-cont col">
-                    <div class="dati-biglietto ">
-                        <h2 id="display-name" class="h5">Full Name</h2>
-                        <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
-                        <h3 id="display-età" class="h4">fascia d'età</h3>
-                    </div>
                 </div>
 
 
+                <button type="submit" class="btn btn-primary w-100 py-2" value="send"> calcola il prezzo del viaggio!
+                </button>
+
+                </form>
             </div>
+
+            <!--creao strurrura biglietto creato-->
+
+            <div class="biglietto-cont col">
+                <div class="dati-biglietto ">
+                    <h2 id="display-name" class="h5">Full Name</h2>
+                    <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
+                    <h3 id="display-costo" class="h4">costo del biglietto</h3>
+                </div>
+            </div>
+
+
+        </div>
 
     </main>
 </body>
