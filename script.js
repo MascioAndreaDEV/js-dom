@@ -1,7 +1,7 @@
 // JS creo nodi HTML per la manipolazione e strazione dei dati
 
 
-const userForm = document.getElementById("biglietteria");
+const userForm = document.getElementById("form-biglietteria");
 
 const nomeUtenteI = document.getElementById("nome-completo");
 
@@ -19,6 +19,10 @@ const displayKm = document.getElementById('display-distanza');
 const displayEta = document.getElementById('display-età');
 
 const displayCosto = document.getElementById('display-costo');
+
+//collego il nodo del codice PNR
+
+const codicePnr = document.getElementById('display-pnr');
 
 
 
@@ -50,21 +54,23 @@ userForm.addEventListener('submit', function (event) {
      * @returns 
      */
 
-    const costoBigliettoBase = (chilometriDaPercorrere) => chilometriDaPercorrere * 0.21;
+    const costoBigliettoBase = (km) => km * 0.21;
 
-    const costoBase = costoBigliettoBase(chilometriDaPercorrere)
+    const prezzoBase = costoBigliettoBase(chilometriDaPercorrere);
 
-    const costoTotale = (costoBigliettoBase, eta) => {
+    // Creo parte di logica per lo sconto, in base all'età dell'utente
+
+    const costoTotale = (prezzoBase, eta) => {
         if (eta === 'minorenne') {
-            return (costoBigliettoBase * 0.8)
+            return (prezzoBase * 0.8)
 
         }
 
         else if (eta === 'over-65') {
-            return (costoBigliettoBase * 0.6)
+            return (prezzoBase * 0.6)
         }
 
-        else { return costoBigliettoBase }
+        else { return prezzoBase }
 
     }
 
@@ -73,11 +79,24 @@ userForm.addEventListener('submit', function (event) {
 
     displayName.innerHTML = nomeCompleto;
     displayKm.innerHTML = chilometriDaPercorrere;
-    displayCosto.innerHTML = costoTotale(costoBase, eta).toFixed(2) + "$";
+    displayCosto.innerHTML = costoTotale(prezzoBase, eta).toFixed(2) + "$";
+
+    //mostro il biglietto solo al submit del form
+
+    const displayBiglietto = document.getElementById('bigliettoErogato');
+
+    displayBiglietto.classList.remove('d-none');
+
+    //creao la generazione di un codice PNR del biglietto
+
+    const generaPnr = (Math.floor(Math.random() * 900000) + 100000);
+
+    //Assegno codice PNR al displayBiglietto
+
+    codicePnr.innerHTML = `Codice PNR: ${generaPnr}`;
 
 
 
-    // Creo parte di logica per lo sconto, in base all'età dell'utente
 
 })
 

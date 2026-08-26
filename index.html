@@ -6,19 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
     <title>Document</title>
 </head>
 
 <body>
     <header>
-        <h1 class="mt-5 mb-5 text-center text-primary"> Prenota il tuo biglietto MascioTreni</h1>
+        <h1 class="titolo mt-5 mb-5 text-center"> Prenota il tuo biglietto MascioTreni </h1>
     </header>
 
     <main>
 
         <!--contenitore del form -->
-        <div class="container my-5">
+        <div class="container my-5" id="biglietteria">
             <div class="row row g-4">
 
                 <!-- creo il form -->
@@ -26,7 +27,7 @@
 
                     <h3 class="h5 mb-4 text-secondary">Inserisci i tuoi Dati</h3>
 
-                    <form action="" id="biglietteria">
+                    <form action="" id="form-biglietteria">
 
                         <div class="mb-3">
                             <label for="nome-completo" class="form-label">Inserisci il tuo Nome e cognome</label>
@@ -57,7 +58,7 @@
                         </div>
                 </div>
 
-
+                <!-- creo pulsante per l'invio dei dati del form-->
                 <button type="submit" class="btn btn-primary w-100 py-2" value="send"> calcola il prezzo del viaggio!
                 </button>
 
@@ -66,11 +67,32 @@
 
             <!--creao strurrura biglietto creato-->
 
-            <div class="biglietto-cont col">
-                <div class="dati-biglietto ">
-                    <h2 id="display-name" class="h5">Full Name</h2>
-                    <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
-                    <h3 id="display-costo" class="h4">costo del biglietto</h3>
+            <div class="biglietto-cont col d-none" id="bigliettoErogato">
+                <div class="dati-biglietto">
+                    <div class="dato-nome">
+                        <span class="label-passeggero">Nome passeggero </span>
+                        <h3 id="display-name" class="h4">Full Name</h3>
+                    </div>
+
+
+                    <div class="dato-distanza">
+                        <span class="distanza"> Kilometri di vaggio </span>
+                        <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
+                    </div>
+
+
+                    <div class="dato-costo">
+                        <span class="label-costo"> Costo biglietto </span>
+                        <h3 id="display-costo" class="h4">costo del biglietto</h3>
+                    </div>
+
+
+                    <div class="dato-costo">
+                        <span class="label-PNR"> Codice PNR </span>
+                        <h3 id="display-pnr" class="h4">Codice PNR: -</h3>
+                    </div>
+
+
                 </div>
             </div>
 

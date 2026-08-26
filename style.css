@@ -1,0 +1,91 @@
+/* importo gont personalizzato da google font*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+/* creo variabili root per collegarle poi */
+
+:root {
+
+    /* Sfondo scuro principale */
+    --bg-dark: #0f172a;
+
+    /* Sfondo dei contenitori/card */
+    --bg-card: #1e293b;
+
+    /* Giallo ambra (luci stazione) */
+    --accent-gold: #f59e0b;
+
+    /* Testo chiaro */
+    --text-light: #f8fafc;
+
+    /* Testo secondario sfumato */
+    --text-muted: #94a3b8;
+
+    /* Colore dei bordi metallici */
+    --border-color: #334155;
+
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-light);
+    background: radial-gradient(circle at center, var(--bg-card) 0%, var(--bg-dark) 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.titolo {
+
+    color: var(--accent-gold);
+}
+
+
+#biglietteria {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 15px -3px rgba(0 0 0 / 0.3);
+
+}
+
+.btn-primary {
+    background-color: var(--accent-gold);
+    border-color: var(--accent-gold);
+    color: var(--bg-dark);
+    font-weight: 600;
+
+    /* Applica la transizione fluida a tutte le proprietà che cambieranno */
+    transition: all 0.3s ease;
+}
+
+
+/* uso pseudostati per creare piccola animazione con transition */
+
+.btn-primary:hover {
+    background-color: #d97706;
+    border-color: #d97706;
+
+    /*transform: È una proprietà CSS che ti permette di modificare la forma, la dimensione o la posizione di un elemento (es. ruotarlo, scalarlo o spostarlo) nello spazio senza alterare il flusso del layout circostante*/
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(245 158 11 / 0.4);
+}
+
+/*creo layout del biglietto creato*/
+
+#bigliettoErogato {
+    color: azure;
+    border: 5px dashed var(--accent-gold);
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.dati-biglietto {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
