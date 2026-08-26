@@ -93,7 +93,7 @@ userForm.addEventListener('submit', function (event) {
 
     //Assegno codice PNR al displayBiglietto
 
-    codicePnr.innerHTML = `Codice PNR: ${generaPnr}`;
+    codicePnr.innerHTML = generaPnr;
 
 
 

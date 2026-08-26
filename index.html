@@ -13,10 +13,20 @@
 
 <body>
     <header>
-        <h1 class="titolo mt-5 mb-5 text-center"> Prenota il tuo biglietto MascioTreni </h1>
+        <div class="header">
+            <div class="header-menu">
+                <ul class="hamburger-menu">
+                    <li class="home"><a href="#">Home</a></li>
+                    <li class="biglietteria-hamb"><a href="#">Biglietteria</a></li>
+                    <li class="info"><a href="#">Info & contatti</a></li>
+                </ul>
+            </div>
+        </div>
     </header>
 
     <main>
+
+        <h1 class="titolo mt-5 mb-5 text-center"> Prenota il tuo biglietto MascioTreni </h1>
 
         <!--contenitore del form -->
         <div class="container my-5" id="biglietteria">
@@ -70,25 +80,25 @@
             <div class="biglietto-cont col d-none" id="bigliettoErogato">
                 <div class="dati-biglietto">
                     <div class="dato-nome">
-                        <span class="label-passeggero">Nome passeggero </span>
+                        <span class="label label-passeggero">Nome passeggero </span>
                         <h3 id="display-name" class="h4">Full Name</h3>
                     </div>
 
 
                     <div class="dato-distanza">
-                        <span class="distanza"> Kilometri di vaggio </span>
+                        <span class="label label-distanza"> Kilometri di vaggio </span>
                         <h3 id="display-distanza" class="h4"> Km da percorrere</h3>
                     </div>
 
 
                     <div class="dato-costo">
-                        <span class="label-costo"> Costo biglietto </span>
+                        <span class="label label-costo"> Costo biglietto </span>
                         <h3 id="display-costo" class="h4">costo del biglietto</h3>
                     </div>
 
 
                     <div class="dato-costo">
-                        <span class="label-PNR"> Codice PNR </span>
+                        <span class=" label label-PNR"> Codice PNR </span>
                         <h3 id="display-pnr" class="h4">Codice PNR: -</h3>
                     </div>
 

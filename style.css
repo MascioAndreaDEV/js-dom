@@ -89,3 +89,46 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
+.label {
+    color: var(--text-muted);
+}
+
+header {
+    background-image: url(./Assets/Gemini_Generated_Image_.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    min-height: 100px;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: color 0.2s ease;
+
+}
+
+.hamburger-menu a:hover {
+    color: var(--accent-gold);
+}
+
+.hamburger-menu {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: x-large;
+    font-weight: 600;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration-line: none;
+    color: var(--text-light);
+}
