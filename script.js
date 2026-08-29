@@ -100,6 +100,21 @@ userForm.addEventListener('submit', function (event) {
 
 })
 
+/* creo hamburger menu, dichiaro variabili per collegare nodo HTML*/
+
+const hambMenu = document.querySelector('.hamburger-menu');
+
+const menuButton = document.getElementById('hamburger-btn');
+
+
+/* mostro il menu solo quando cliccato, aggiunto un ascoltatore di eventi al button*/
+
+menuButton.addEventListener('click', function () {
+    hambMenu.classList.toggle('d-none')
+
+})
+
+
 
 
 
