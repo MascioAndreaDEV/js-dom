@@ -114,6 +114,15 @@ menuButton.addEventListener('click', function () {
 
 })
 
+/*utilizzo la stessa logica per chiudere il menù*/
+
+const exitMenuBtn = document.querySelector('.exit-menu-btn')
+
+exitMenuBtn.addEventListener('click', function () {
+
+    hambMenu.classList.toggle('d-none')
+
+})
 
 
 
