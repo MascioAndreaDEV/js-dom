@@ -125,5 +125,24 @@ exitMenuBtn.addEventListener('click', function () {
 })
 
 
+/*inzializzo logica per apertura e chiusura chat assistenza*/
+
+const chatAssistenza = document.querySelector('.service-chat');
+
+const openChatButton = document.getElementById('chat-button');
+
+const closeChatButton = document.querySelector('.close-button');
+
+/*toggle classe D-none per mostrare chat solo quando clicco*/
+
+openChatButton.addEventListener('click', function () {
+    chatAssistenza.classList.toggle('d-none');
+
+})
+
+closeChatButton.addEventListener('click', function () {
+
+    chatAssistenza.classList.toggle('d-none');
+})
 
 

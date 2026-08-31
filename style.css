@@ -52,7 +52,7 @@ body {
 .btn-primary {
     background-color: var(--accent-gold);
     border-color: var(--accent-gold);
-    color: var(--bg-dark);
+    color: var(--text-light);
     font-weight: 600;
 
     /* Applica la transizione fluida a tutte le proprietà che cambieranno */
@@ -71,6 +71,20 @@ body {
     transform: translateY(-2px);
 
     box-shadow: 0 4px 12px rgba(245 158 11 / 0.4);
+}
+
+/* utilizzo animazione pre-impostata da libreria esterna e ne modifico i valori per regolarla in base al tema della pagina*/
+
+.liquid {
+    background: linear-gradient(var(--accent-gold) 0 0) no-repeat calc(200% - var(--p, 0%)) 100% / 200% var(--p, 0.2em);
+    transition: 0.3s var(--t, 0s),
+        background-position 0.3s calc(0.3s - var(--t, 0s));
+}
+
+.liquid:hover {
+    --p: 100%;
+    --t: 0.3s;
+    color: #fff;
 }
 
 /*creo layout del biglietto creato*/
@@ -110,7 +124,7 @@ header {
     align-items: center;
     position: relative;
     background-color: rgba(0, 0, 0, 0.5);
-    transition: color 0.2s ease;
+    transition: color 0.5s ease;
 
 }
 
@@ -138,7 +152,7 @@ header {
     blur (n px) : Definisce il raggio di sfocatura in pixel.  */
 
     backdrop-filter: blur(8px);
-    background-color: rgba(15, 23, 42, 0.95);
+    background-color: rgba(15, 23, 42, 0.6);
 
 
 }
@@ -156,7 +170,85 @@ a {
 
     border: none;
     background: transparent;
-    color: var(--accent-gold);
+    background-color: rgba(15, 23, 42, 0.6);
+    color: var(--text-light);
     cursor: pointer;
     font-size: 40px;
+}
+
+
+#chat-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    position: fixed;
+    bottom: 50px;
+    right: 24px;
+    color: var(--bg-card);
+}
+
+.icona-service {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    color: var(--accent-gold);
+
+}
+
+.service-chat {
+
+    display: grid;
+    position: fixed;
+    bottom: 115px;
+    right: 25px;
+    width: 300px;
+    height: 380px;
+    background-color: var(--accent-gold);
+    justify-content: center;
+    align-content: space-between;
+}
+
+.chat-header {
+
+    width: 300px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 3px double darkgoldenrod;
+}
+
+.close-button {
+
+    border-radius: 50%;
+    border: none;
+    color: white;
+    background-color: var(--accent-gold);
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+}
+
+.chat-body {
+
+    background-color: #fff;
+    height: 315px;
+}
+
+.chat-footer {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    background-color: #fff;
+}
+
+.text-area {
+
+    width: 268px;
 }
